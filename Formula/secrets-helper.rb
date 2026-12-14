@@ -1,9 +1,9 @@
 class SecretsHelper < Formula
   desc "macOS keychain manager that replaces .env files, with AI agent skill bundle"
   homepage "https://github.com/frontmatters/secrets-helper"
-  url "https://github.com/frontmatters/secrets-helper/archive/refs/tags/v0.3.0.tar.gz"
-  version "0.3.0"
-  sha256 "95cd63f253277a9c5ad1cfbec33983e37cf0e2982471ad79c64fdefc7e57ce90"
+  url "https://github.com/frontmatters/secrets-helper/archive/refs/tags/v0.4.0.tar.gz"
+  version "0.4.0"
+  sha256 "ebf1c543b86c9f9862f1e572c71d245ee724472c44fdb12582cf4d8e4c271e98"
   license "MIT"
 
   depends_on :macos
